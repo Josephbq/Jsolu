@@ -130,7 +130,7 @@ Antes de comenzar, asegúrate de tener instalado:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/jsolutions-finanzas.git
+git clone https://github.com/Josephbq/Jsolu.git
 cd jsolutions-finanzas
 ```
 
